@@ -6,6 +6,36 @@ This project allows users to search for weather data, analyze historical tempera
 
 ---
 
+# Screenshots
+
+## Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+---
+
+## Weather Forecast
+
+![Forecast](screenshots/forecast.png)
+
+---
+
+## Weather Statistics
+
+![Statistics](screenshots/statistics.png)
+
+---
+
+## City Comparison
+
+![Comparison](screenshots/comparison.png)
+
+## Weather Database
+
+![Database](screenshots/database.png)
+
+---
+
 # Features
 
 ## Weather Search
@@ -117,34 +147,3 @@ Weather data is provided by the Open-Meteo API:
 - Geocoding API
 - Historical Archive API
 
----
-
-# Screenshots
-
-## Dashboard
-
-![Dashboard](screenshots/dashboard.png)
-
----
-
-## Weather Forecast
-
-![Forecast](screenshots/forecast.png)
-
----
-
-## Weather Statistics
-
-![Statistics](screenshots/statistics.png)
-
----
-
-## City Comparison
-
-![Comparison](screenshots/comparison.png)
-
----
-
-## Weather Database
-
-![Database](screenshots/database.png)
