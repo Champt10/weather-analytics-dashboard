@@ -12,19 +12,13 @@ This project allows users to search for weather data, analyze historical tempera
 
 ![Dashboard](screenshots/dashboard.png)
 
----
-
 ## Weather Forecast
 
 ![Forecast](screenshots/forecast.png)
 
----
-
 ## Weather Statistics
 
 ![Statistics](screenshots/statistics.png)
-
----
 
 ## City Comparison
 
@@ -63,9 +57,6 @@ This project allows users to search for weather data, analyze historical tempera
 - Sort records
 - Export database records as CSV
 
-## Automatic Historical Backfill
-If a city does not already contain enough historical data, the application automatically downloads approximately one year of weather history using the Open-Meteo Archive API.
-
 ---
 
 # Technologies Used
@@ -77,65 +68,6 @@ If a city does not already contain enough historical data, the application autom
 - Plotly
 - Matplotlib
 - Open-Meteo API
-
----
-
-# Installation
-
-## Clone the Repository
-
-```bash
-git clone <your-repository-url>
-```
-
-## Navigate Into the Project Directory
-
-```bash
-cd weather-dashboard
-```
-
-## Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-## Run the Application
-
-```bash
-streamlit run app.py
-```
-
----
-
-# Project Structure
-
-```text
-weather-dashboard/
-│
-├── app.py
-├── database.py
-├── weather_api.py
-├── weather.db
-├── requirements.txt
-├── README.md
-```
-
----
-
-# Dashboard Pages
-
-## Weather Search
-Search for current weather conditions and view 7-day forecast data.
-
-## Weather Statistics
-Analyze historical weather data using statistics and rolling average graphs.
-
-## Compare Cities
-Compare historical temperature trends between multiple cities using interactive line charts.
-
-## Weather Database
-View, filter, sort, and export stored weather data.
 
 ---
 
